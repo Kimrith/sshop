@@ -20,7 +20,7 @@ export class Home {
     const existingProductIndex = this.cart.findIndex((p) => p.id === product.id);
 
     if (existingProductIndex > -1) {
-      this.cart[existingProductIndex].addcart += 1;
+      this.cart[existingProductIndex].addcart;
     } else {
       product.addcart = 1;
       this.cart.push(product);

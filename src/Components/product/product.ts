@@ -15,10 +15,6 @@ export class Product implements OnInit {
   discountedPrice: number = 0;
 
   onAddToCart(product_item: any) {
-    // simple alert instead of SweetAlert
-    alert('✅ Product added successfully!');
-
-    // update addcart
     product_item.addcart = (product_item.addcart || 0) + 1;
 
     // emit event
