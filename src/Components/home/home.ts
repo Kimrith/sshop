@@ -62,6 +62,7 @@ export class Home {
     this.total = 0;
     localStorage.removeItem('cart');
     localStorage.removeItem('total');
+    localStorage.removeItem('productAddCartMap');
 
     this.product_items.forEach((item) => (item.addcart = 0));
   }
